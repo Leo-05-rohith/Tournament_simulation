@@ -1,0 +1,9 @@
+8
+Ronaldo 95
+Messi 99
+Neymar 90
+Mbappe 97
+Haaland 96
+Kane 92
+Modric 88
+Salah 93
